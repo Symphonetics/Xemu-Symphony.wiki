@@ -1,6 +1,6 @@
 # Xemu Symphony Documentation Index
 
-Welcome to the documentation hub for **Xemu Symphony** (`release3`), a feature-complete pure-C99 low-level (LLE) and high-level (HLE) implementation of the Original Xbox NVIDIA MCPX Audio Processing Unit (VP, GP, EP, DSP DMA) and Intel ICH AC'97 Audio Codec Interface (ACI).
+Welcome to the documentation hub for **Xemu Symphony** (`release5`), a feature-complete pure-C99 low-level (LLE) and high-level (HLE) implementation of the Original Xbox NVIDIA MCPX Audio Processing Unit (VP, GP, EP, DSP DMA) and Intel ICH AC'97 Audio Codec Interface (ACI).
 
 All technical documents live directly in the `master` branch so they remain version-controlled and never drift from the codebase. Use this page as a map to the full reference archive.
 
@@ -13,7 +13,7 @@ All technical documents live directly in the `master` branch so they remain vers
 | **[README & Quick Start](https://github.com/Synkronicity/Xemu-Symphony/blob/master/README.md)** | Players & Testers | Feature overview, 2:2:2 audio setup table (Headphones 3D, 5.1 AVR, Stereo, Steam Deck HLE), curated non-audio fixes, and build instructions. |
 | **[MCPX APU & DSP56362 Architecture and Porting Guide](https://github.com/Synkronicity/Xemu-Symphony/blob/master/docs/MCPX_SYMPHONY_ARCHITECTURE_AND_PORTING.md)** | Emulator Developers | Complete hardware mental model, the seven Xbox silicon gotchas, pure-C99 DSP56362 invariants, and the C/C++ wiring contract for porting Symphony to non-Xemu emulators. |
 | **[GitHub Pages Overview](https://synkronicity.github.io/Xemu-Symphony/)** | Everyone | Visual signal-flow diagram, performance ledger, and quick navigation. |
-| **[Releases & Binaries](https://github.com/Synkronicity/Xemu-Symphony/releases)** | Players | Stable releases (`release3`), `continuous` hotfixes, and automated `canary-rolling` upstream sync builds (Windows, Linux AppImage, macOS Apple Silicon & Intel). |
+| **[Releases & Binaries](https://github.com/Synkronicity/Xemu-Symphony/releases)** | Players | Stable releases (`release5`), `continuous` hotfixes, and automated `canary-rolling` upstream sync builds (Windows, Linux AppImage, macOS Apple Silicon & Intel). |
 
 ---
 
